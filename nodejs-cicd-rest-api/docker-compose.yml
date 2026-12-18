@@ -1,0 +1,9 @@
+services:
+  api:
+    build: .
+    image: nodejs-cicd-rest-api:local
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+    restart: unless-stopped
